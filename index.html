@@ -13,24 +13,33 @@
 <body>
     <h1>StoryKit Demo Experiences</h1>
 
-    <!-- tab switcher -->
-    <div class="tab">
-        <button id="choosetab" class="tablinks">Select story</button>
-        <button id="jsontab" class="tablinks">View Data Model JSON</button>
-        <button id="rendertab" class="tablinks">Render</button>
-    </div>
+    <p>Select a story from the list at the top, inspect and edit the JSON if you wish,
+        then press "Load" to load it into the player.
+        Playback is started from within the player.</p>
 
     <!-- Select a story -->
-    <div id='chooser' class='tabcontent'>
+    <div id='chooser'>
+        <h2>Available stories</h2>
         <div id='choices' class='selection'></div>
     </div>
 
+    <hr />
+
+    <!-- View/edit json -->
+    <div id='jsoncontent' class='jsoncontent tabcontent'>
+        <h2>Story JSON</h2>
+        <div id='json-view'></div>
+        <button id='runjson' disabled>Load</button>
+    </div>
+
+    <hr />
+
     <!-- View rendered content -->
-    <div id='renderer' class='tabcontent'>
-        <h2 id='story-title' class='story-title'>No story selected</h2>
+    <div id='renderer'>
+        <h2 id='story-title' class='story-title'>Play Story: No story selected</h2>
         <div class='romper-container'>
             <div class='romper-target' id="romper-target">
-                <p class='render-placeholder'>Select a demo story and it will be rendered here.</p>
+                <p class='render-placeholder'>Select a demo story, press "Run", and it will be rendered here.</p>
             </div>
         </div>
         <div><!-- restart button -->
@@ -43,12 +52,6 @@
             <p>The first Narrative Element is already loaded, so the story will need to be restarted to apply changes.</p>
             <div id='variables-generic'>Load a story to see its variables.</div>
         </div> -->
-    </div>
-
-    <!-- View/edit json -->
-    <div id='jsoncontent' class='jsoncontent tabcontent'>
-        <div id='json-view'></div>
-        <button id='runjson' disabled>Run</button>
     </div>
 
     <!-- information for users -->

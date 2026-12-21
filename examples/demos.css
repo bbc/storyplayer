@@ -1,12 +1,12 @@
 body {
   font-family: system-ui;
   min-width: 35rem;
+  margin: 1em;
 }
 
 .romper-container {
-  height: 500px;
-  width: 889px;
-  overflow: auto;
+  height: 547px;
+  width: 1000px;
   resize: both;
 }
 
@@ -39,11 +39,10 @@ body {
 .render-placeholder {
   background: lightblue;
   color: black;
-  height: 50px;
-  padding: 200px 5%;
+  height: 100%;
+  line-height: 100px;
   text-align: center;
-  vertical-align: middle;
-  width: 90%;
+  width: 100%;
 }
 
 #choices p {
