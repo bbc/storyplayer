@@ -1,4 +1,3 @@
-// @ts-expect-error - https://github.com/shaka-project/shaka-player/issues/3185
 import shaka from "shaka-player"
 import {
     getSetting,

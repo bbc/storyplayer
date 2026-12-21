@@ -132,7 +132,7 @@ export default class SimpleTextRenderer extends BaseTimedIntervalRenderer {
 
             const guiLayer = document.getElementById("gui-layer")
             if (guiLayer) guiLayer.classList.remove("overflowing-text")
-        } catch (e) {
+        } catch {
             logger.warn("could not remove text renderer element")
         }
 
