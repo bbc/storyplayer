@@ -55,7 +55,6 @@ export const UA_DEBUG_FLAG = "debugUA"
 export const DISABLE_LOOKAHEAD_FLAG = "disableLookahead"
 export const OVERRIDE_PLAYOUT = "overrideEngine"
 export const OVERRIDE_PLAYOUT_FORMAT = "overrideFormat"
-export const SHAKA_DEBUG_LEVEL = "debugShaka"
 export const OVERRIDE_ACTIVE_BUFFERING = "overrideActiveBuffering"
 export const OVERRIDE_INACTIVE_BUFFERING = "overrideInactiveBuffering"
 export const getSetting = settingName => {
