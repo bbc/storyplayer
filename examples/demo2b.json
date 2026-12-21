@@ -291,7 +291,7 @@
             "tags": {},
             "asset_collection_type": "urn:x-object-based-media:asset-collection-types:image/v1.0",
             "assets": {
-                "image_src": "https://rdux.files.bbci.co.uk/romper/startimage.jpg"
+                "image_src": "http://localhost:5173/examples/media/img_red1.png"
             }
         },
         {
@@ -303,7 +303,7 @@
             "tags": {},
             "asset_collection_type": "urn:x-object-based-media:asset-collection-types:simple-av/v1.0",
             "assets": {
-                "av_src": "https://rdux.files.bbci.co.uk/romper/step1.m4v"
+                "av_src": "http://localhost:5173/examples/media/vid_yellow_2.mp4"
             }
         },
         {
@@ -315,7 +315,7 @@
             "tags": {},
             "asset_collection_type": "urn:x-object-based-media:asset-collection-types:simple-av/v1.0",
             "assets": {
-                "av_src": "https://rdux.files.bbci.co.uk/romper/step2.m4v"
+                "av_src": "http://localhost:5173/examples/media/vid_blue_3.mp4"
             }
         },
         {
@@ -327,7 +327,7 @@
             "tags": {},
             "asset_collection_type": "urn:x-object-based-media:asset-collection-types:simple-av/v1.0",
             "assets": {
-                "av_src": "https://rdux.files.bbci.co.uk/romper/step2a.m4v"
+                "av_src": "http://localhost:5173/examples/media/vid_purple_2.mp4"
             }
         },
         {
@@ -339,7 +339,7 @@
             "tags": {},
             "asset_collection_type": "urn:x-object-based-media:asset-collection-types:simple-av/v1.0",
             "assets": {
-                "av_src": "https://rdux.files.bbci.co.uk/romper/step3.mp4"
+                "av_src": "http://localhost:5173/examples/media/vid_purple_4.mp4"
             }
         }
     ]
