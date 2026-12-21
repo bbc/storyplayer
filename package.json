@@ -59,7 +59,7 @@
     "browser-bunyan": "^1.5.3",
     "eventemitter3": "^5.0.0",
     "json-logic-js": "^2.0.0",
-    "shaka-player": "^4.10.8",
+    "shaka-player": "^5.3.9",
     "three": "^0.148.0",
     "uuid": "^14.0.3"
   }
