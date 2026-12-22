@@ -1,3 +1,4 @@
+@use './colours';
 $facebook-blue: #3b5998;
 
 .romper-share-list {
@@ -6,16 +7,16 @@ $facebook-blue: #3b5998;
   padding-left: 0;
 
   li {
-    border: 1px solid $transparent;
+    border: 1px solid colours.$transparent;
     list-style: none;
     padding: 0.5em;
 
     &:hover {
-      border: 1px solid $white;
+      border: 1px solid colours.$white;
     }
 
     button {
-      background-color: $transparent;
+      background-color: colours.$transparent;
       background-position: center;
       background-repeat: no-repeat;
       background-size: contain;

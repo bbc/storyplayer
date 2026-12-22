@@ -152,7 +152,7 @@ export default class ThreeJsImageRenderer extends BaseTimedIntervalRenderer {
                         },
                     )
                     this._imageMesh = ThreeJSDriver.loadImage(mediaUrl)
-                } catch (err) {
+                } catch {
                     throw new Error(
                         "Could not resolve media source for 360 image",
                     )

@@ -1,3 +1,4 @@
+@use './colours';
 $px-button-width: 470px;
 $px-screen-width: 1920px;
 $px-border-width: 50px;
@@ -58,7 +59,7 @@ $px-border-width: 50px;
     }
 
     .romper-link-control {
-      border: 5px solid $px-border;
+      border: 5px solid colours.$px-border;
       margin: 0 $px-border-width;
       max-width: $px-button-width;
       min-width: $px-button-width;
@@ -72,24 +73,24 @@ $px-border-width: 50px;
       }
 
       &:focus {
-        background: $px-border;
-        border: 5px solid $px-border;
+        background: colours.$px-border;
+        border: 5px solid colours.$px-border;
       }
     }
 
     .romper-ux-divider {
-      border-bottom: 2px solid $white;
+      border-bottom: 2px solid colours.$white;
       left: 0;
       width: $px-screen-width;
     }
 
     .romper-control-selected {
       &.text {
-        border: 5px solid $px-highlight;
+        border: 5px solid colours.$px-highlight;
       }
 
       .romper-link-icon-container {
-        border: 5px solid $px-highlight;
+        border: 5px solid colours.$px-highlight;
       }
     }
 
@@ -97,11 +98,11 @@ $px-border-width: 50px;
     .romper-control-selected {
       &.default {
         &.text {
-          border: 5px solid $px-highlight;
+          border: 5px solid colours.$px-highlight;
         }
 
         .romper-link-icon-container {
-          border: 5px solid $px-highlight;
+          border: 5px solid colours.$px-highlight;
         }
       }
     }
@@ -110,17 +111,17 @@ $px-border-width: 50px;
   .romper-gui > .romper-overlays.keyboard-active { // sass-lint:disable-line force-element-nesting
     .romper-link-control {
       &:focus {
-        border: 5px solid $px-border;
+        border: 5px solid colours.$px-border;
 
         &.default {
-          border: 5px solid $px-highlight;
+          border: 5px solid colours.$px-highlight;
         }
       }
     }
   }
 
   .romper-ux-countdown {
-    background: $px-highlight;
+    background: colours.$px-highlight;
     height: 6px;
     transform: translate(0 -3px);
   }

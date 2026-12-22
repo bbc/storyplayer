@@ -1,7 +1,7 @@
-@import './colours';
-@import './social';
-@import './functions';
-@import './px';
+@use './colours';
+@use './social';
+@use './functions';
+@use './px';
 
 $romper-button-height: 25px;
 $romper-button-width: 25px;
@@ -16,7 +16,7 @@ $start-button-size: 15vw;
 }
 
 @mixin button {
-  background-color: $transparent;
+  background-color: colours.$transparent;
   border: 0;
   height: $romper-button-height;
   margin: 5px 0 0;
@@ -27,18 +27,18 @@ $start-button-size: 15vw;
 
   &:hover,
   &:focus {
-    background-color: $highlight-invert;
+    background-color: colours.$highlight-invert;
     filter: invert(100%);
   }
 
   &.romper-button-selected {
-    border-bottom: 4px solid $highlight;
+    border-bottom: 4px solid colours.$highlight;
     padding-bottom: 0;
   }
 }
 
 @mixin button-icon($background-image) {
-  background-color: $transparent;
+  background-color: colours.$transparent;
   background-image: url($background-image);
   background-position: center;
   background-repeat: no-repeat;
@@ -51,7 +51,7 @@ $start-button-size: 15vw;
 
 @mixin overlay {
   align-items: center;
-  background-color: $backing-colour;
+  background-color: colours.$backing-colour;
   display: flex;
   max-height: 70%;
   max-width: 60%;
@@ -82,7 +82,7 @@ $start-button-size: 15vw;
   width: 100%;
 
   div {
-    color: $accent-colour;
+    color: colours.$accent-colour;
     display: table-cell;
     padding: 20px;
     text-align: center;
@@ -114,7 +114,7 @@ $start-button-size: 15vw;
 }
 
 .romper-player {
-  color: $accent-colour;
+  color: colours.$accent-colour;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -171,8 +171,8 @@ $start-button-size: 15vw;
   .romper-error {
     -moz-transform: translateX(-50%) translateY(-50%);
     -webkit-transform: translateX(-50%) translateY(-50%);
-    background-color: $forty-percent-black;
-    border: 1px solid $white;
+    background-color: colours.$forty-percent-black;
+    border: 1px solid colours.$white;
     height: auto;
     left: 50%;
     padding: 10px;
@@ -191,7 +191,7 @@ $start-button-size: 15vw;
   }
 
   .romper-media {
-    background-color: $romper-background-color;
+    background-color: colours.$romper-background-color;
 
     &.romper-prestart {
       .romper-start-image {
@@ -203,7 +203,7 @@ $start-button-size: 15vw;
       }
 
       .romper-privacy-notice {
-        background: linear-gradient($transparent 0%, $var-panel-background 30%, $var-panel-background 100%);
+        background: linear-gradient(colours.$transparent 0%, colours.$var-panel-background 30%, colours.$var-panel-background 100%);
         bottom: 0;
         height: 150px;
         left: 0;
@@ -213,7 +213,7 @@ $start-button-size: 15vw;
         z-index: 10;
 
         a {
-          color: $highlight;
+          color: colours.$highlight;
         }
 
         >p {
@@ -230,7 +230,7 @@ $start-button-size: 15vw;
   }
 
   .romper-loading {
-    background-color: $romper-background-color;
+    background-color: colours.$romper-background-color;
     height: 100%;
     position: absolute;
     width: 100%;
@@ -272,7 +272,7 @@ $start-button-size: 15vw;
   }
 
   .romper-audio-element {
-    background: $romper-background-color;
+    background: colours.$romper-background-color;
     background-image: url('../images/volume-high.svg');
     background-position: 50%;
     background-repeat: no-repeat;
@@ -283,8 +283,8 @@ $start-button-size: 15vw;
   }
 
   .romper-text-element {
-    background: $romper-background-color;
-    color: $white;
+    background: colours.$romper-background-color;
+    color: colours.$white;
     font-size: 1.8rem;
     height: 64.5%;
     margin: 0;
@@ -314,17 +314,17 @@ $start-button-size: 15vw;
   }
 
   .romper-control-selected > .romper-icon {
-    background-color: $highlight;
+    background-color: colours.$highlight;
   }
 
   .romper-icon-control,
   .romper-representation-control {
-    background-color: $transparent;
+    background-color: colours.$transparent;
     border: 0;
   }
 
   .romper-no-icon {
-    background-color: $transparent;
+    background-color: colours.$transparent;
     background-image: url('../images/no-asset.svg');
     background-position: center;
     background-repeat: no-repeat;
@@ -499,7 +499,7 @@ $start-button-size: 15vw;
 
     &:hover,
     &:focus {
-      background-color: $highlight-invert;
+      background-color: colours.$highlight-invert;
       filter: invert(100%);
     }
 
@@ -509,7 +509,7 @@ $start-button-size: 15vw;
 
       &:hover,
       &:focus {
-        background-color: $highlight-invert;
+        background-color: colours.$highlight-invert;
         filter: invert(100%);
       }
     }
@@ -531,8 +531,8 @@ $start-button-size: 15vw;
     .romper-ignore-button,
     .romper-next-button {
       @include button;
-      border: 1px solid $white;
-      color: $white;
+      border: 1px solid colours.$white;
+      color: colours.$white;
       line-height: $romper-button-height;
       margin: 1em;
       width: 5em;
@@ -547,7 +547,7 @@ $start-button-size: 15vw;
 
   .romper-volume-overlay {
     @include overlay;
-    background-color: $black;
+    background-color: colours.$black;
     bottom: 104px;
     flex-direction: column;
     left: 10%;
@@ -591,7 +591,7 @@ $start-button-size: 15vw;
 
       .romper-volume-range {
         -webkit-appearance: none;
-        background-color: $transparent;
+        background-color: colours.$transparent;
         border: 2px solid transparent;
         margin-left: 5px;
         margin-top: 5px;
@@ -600,13 +600,13 @@ $start-button-size: 15vw;
 
         &::-webkit-slider-runnable-track {
           -webkit-appearance: none;
-          background-color: $white;
+          background-color: colours.$white;
           height: 1px;
         }
 
         &::-webkit-slider-thumb {
           -webkit-appearance: none;
-          background-color: $white;
+          background-color: colours.$white;
           border-radius: 50%;
           height: 12px;
           margin-top: -5px;
@@ -614,15 +614,15 @@ $start-button-size: 15vw;
         }
 
         &::-moz-range-progress {
-          background-color: $highlight;
+          background-color: colours.$highlight;
         }
 
         &::-moz-range-track {
-          background-color: $transparent;
+          background-color: colours.$transparent;
         }
 
         &:focus-visible {
-          border: solid 2px $highlight;
+          border: solid 2px colours.$highlight;
         }
       }
     }
@@ -636,7 +636,7 @@ $start-button-size: 15vw;
 
   .romper-representation-overlay {
     @include overlay;
-    background-color: $black;
+    background-color: colours.$black;
     bottom: 104px;
     flex-wrap: wrap;
     justify-content: center;
@@ -652,7 +652,7 @@ $start-button-size: 15vw;
 
   .romper-icon-overlay {
     @include overlay;
-    background-color: $black;
+    background-color: colours.$black;
     bottom: 104px;
     flex-wrap: wrap;
     justify-content: center;
@@ -695,7 +695,7 @@ $start-button-size: 15vw;
   }
 
   .romper-link-choice-overlay {
-    background: linear-gradient($transparent 0%, $forty-percent-black 20%, $ninety-percent-black 100%);
+    background: linear-gradient(colours.$transparent 0%, colours.$forty-percent-black 20%, colours.$ninety-percent-black 100%);
     bottom: 0;
     display: flex;
     left: 0;
@@ -757,7 +757,7 @@ $start-button-size: 15vw;
 
     .romper-link-control {
       background: none;
-      border-bottom-color: $transparent;
+      border-bottom-color: colours.$transparent;
       border-bottom-style: solid;
       border-bottom-width: $romper-button-border;
       border-left: 2px solid transparent;
@@ -782,22 +782,22 @@ $start-button-size: 15vw;
 
     .romper-control-selected {
       &.text {
-        border-bottom: $romper-button-border solid $highlight;
+        border-bottom: $romper-button-border solid colours.$highlight;
       }
 
       .romper-link-icon-container {
-        border: $romper-button-border solid $highlight;
+        border: $romper-button-border solid colours.$highlight;
       }
     }
 
     .romper-control-unselected {
       &.default {
         &.text {
-          border-bottom: $romper-button-border solid $backing-colour;
+          border-bottom: $romper-button-border solid colours.$backing-colour;
         }
 
         .romper-link-icon-container {
-          border: $romper-button-border solid $backing-colour;
+          border: $romper-button-border solid colours.$backing-colour;
         }
       }
     }
@@ -810,7 +810,7 @@ $start-button-size: 15vw;
 
 .romper-link-icon-container {
   align-items: center;
-  border: $romper-button-border solid $transparent;
+  border: $romper-button-border solid colours.$transparent;
   display: flex;
   height: 8em;
   justify-content: center;
@@ -853,16 +853,16 @@ $start-button-size: 15vw;
 
     &:hover,
     &:focus {
-      background-color: $transparent;
+      background-color: colours.$transparent;
 
       >div {
-        background-color: $highlight-invert;
+        background-color: colours.$highlight-invert;
       }
     }
 
     .romper-start-button-icon {
-      background-color: $transparent;
-      border: 1px solid $white;
+      background-color: colours.$transparent;
+      border: 1px solid colours.$white;
       border-radius: 50%;
       height: 0.75 * $start-button-size;
       margin-bottom: auto;
@@ -884,7 +884,7 @@ $start-button-size: 15vw;
     }
 
     .romper-start-button-text-div {
-      color: $white;
+      color: colours.$white;
       font-size: 48px;
       font-weight: bold;
       line-height: $romper-button-height;
@@ -894,7 +894,7 @@ $start-button-size: 15vw;
   }
 
   >.romper-buttons {
-    background: linear-gradient($transparent 0, $black 70%, $black 100%);
+    background: linear-gradient(colours.$transparent 0, colours.$black 70%, colours.$black 100%);
     bottom: 0;
     display: flex;
     height: 100%;
@@ -915,7 +915,7 @@ $start-button-size: 15vw;
     }
 
     &.icons-showing {
-      background: linear-gradient($transparent 0, $black 30%, $black 100%);
+      background: linear-gradient(colours.$transparent 0, colours.$black 30%, colours.$black 100%);
     }
 
     .left,
@@ -942,7 +942,7 @@ $start-button-size: 15vw;
       width: 80%;
 
       >div {
-        border-top: 1px solid $white;
+        border-top: 1px solid colours.$white;
       }
    }
 
@@ -994,7 +994,7 @@ $start-button-size: 15vw;
     &.keyboard-active {
       .romper-link-control {
         &:focus {
-          border: 2px solid $backing-colour;
+          border: 2px solid colours.$backing-colour;
         }
       }
     }
@@ -1050,32 +1050,32 @@ $start-button-size: 15vw;
   }
 
   &:focus-visible {
-    border: solid 2px $highlight;
+    border: solid 2px colours.$highlight;
   }
 
   &[type='range'] {
     -webkit-appearance: none;
-    background-color: $transparent;
+    background-color: colours.$transparent;
 
     &::-webkit-slider-runnable-track {
       -webkit-appearance: none;
-      background-color: $transparent;
+      background-color: colours.$transparent;
     }
 
     &::-moz-range-progress {
-      background-color: $highlight;
+      background-color: colours.$highlight;
     }
 
     &::-moz-range-track {
-      background-color: $transparent;
+      background-color: colours.$transparent;
     }
 
     &::-ms-fill-lower {
-      background-color: $highlight;
+      background-color: colours.$highlight;
     }
 
     &::-ms-fill-upper {
-      background-color: $transparent;
+      background-color: colours.$transparent;
     }
   }
 }
@@ -1101,13 +1101,13 @@ $start-button-size: 15vw;
 }
 
 .romper-render-image {
-  background-color: $romper-background-color;
+  background-color: colours.$romper-background-color;
 }
 
 .romper-behaviour-modal {
-  background-color: $var-panel-background;
+  background-color: colours.$var-panel-background;
   border-radius: 0.5em;
-  color: $white;
+  color: colours.$white;
   padding: 1%;
   z-index: 15;
 
@@ -1146,7 +1146,7 @@ $start-button-size: 15vw;
 }
 
 .romper-close-button {
-  background-color: $transparent;
+  background-color: colours.$transparent;
   background-image: url('../images/circle-x.svg');
   background-position: center;
   background-repeat: no-repeat;
@@ -1160,15 +1160,15 @@ $start-button-size: 15vw;
 
   &:hover,
   &:focus {
-    background-color: $white;
-    border: 1px solid $white;
+    background-color: colours.$white;
+    border: 1px solid colours.$white;
     border-radius: 0.5em;
     filter: none;
   }
 }
 
 .romper-start-image {
-  background-color: $romper-background-color;
+  background-color: colours.$romper-background-color;
   left: 0;
   max-height: 100%;
   max-width: 100%;
@@ -1178,9 +1178,9 @@ $start-button-size: 15vw;
 }
 
 .romper-variable-panel {
-  background: linear-gradient($transparent 0%, $var-panel-background 10%, $var-panel-background 100%);
+  background: linear-gradient(colours.$transparent 0%, colours.$var-panel-background 10%, colours.$var-panel-background 100%);
   bottom: 0;
-  color: $transparent-white;
+  color: colours.$transparent-white;
   display: flex;
   flex-direction: column;
   left: 0;
@@ -1255,9 +1255,9 @@ $start-button-size: 15vw;
   width: 100%;
 
   button {
-    background-color: $transparent;
+    background-color: colours.$transparent;
     border: 0;
-    color: $transparent-white;
+    color: colours.$transparent-white;
     cursor: pointer;
     font-size: 80%;
     margin-bottom: 2%;
@@ -1265,7 +1265,7 @@ $start-button-size: 15vw;
     min-width: 2em;
 
     &.selected {
-      border-bottom: 2px solid $white;
+      border-bottom: 2px solid colours.$white;
     }
   }
 }
@@ -1275,8 +1275,8 @@ $start-button-size: 15vw;
 }
 
 .romper-var-form-range-output {
-  background: $backing-colour;
-  border: 1px solid $white;
+  background: colours.$backing-colour;
+  border: 1px solid colours.$white;
   border-radius: 3px;
   font-size: 65%;
   left: 7vw;
@@ -1286,9 +1286,9 @@ $start-button-size: 15vw;
   top: -20px;
 
   &::after {
-    border-left: 5px solid $transparent;
-    border-right: 5px solid $transparent;
-    border-top: 10px solid $white;
+    border-left: 5px solid colours.$transparent;
+    border-right: 5px solid colours.$transparent;
+    border-top: 10px solid colours.$white;
     content: '';
     height: 0;
     left: 50%;
@@ -1328,7 +1328,7 @@ $start-button-size: 15vw;
 .romper-var-form-list-input {
   select {
     border: 0;
-    color: $dark-grey-blue;
+    color: colours.$dark-grey-blue;
     font-size: 100%;
     height: 3vw;
     text-align: left;
@@ -1347,12 +1347,12 @@ $start-button-size: 15vw;
   input {
     border: 0;
     border-radius: 5px;
-    color: $dark-grey-blue;
+    color: colours.$dark-grey-blue;
     height: 2.5vw;
     text-align: center;
 
     &.romper-var-form-slider-input {
-      background: $romper-background-color;
+      background: colours.$romper-background-color;
       margin-left: 0;
       margin-top: 1vw;
       width: 60%;
@@ -1415,9 +1415,9 @@ $start-button-size: 15vw;
 }
 
 .romper-var-form-button {
-  background-color: $transparent;
+  background-color: colours.$transparent;
   border-radius: 3px;
-  color: $transparent-white;
+  color: colours.$transparent-white;
   cursor: pointer;
   font-size: 80%;
   max-height: 40px;
@@ -1434,7 +1434,7 @@ $start-button-size: 15vw;
 }
 
 .romper-ux-divider {
-  border-bottom: 1px solid $white;
+  border-bottom: 1px solid colours.$white;
   display: none;
   height: 2px;
   left: 10%;
@@ -1450,7 +1450,7 @@ $start-button-size: 15vw;
 }
 
 .romper-ux-countdown {
-  background: $highlight;
+  background: colours.$highlight;
   height: 2px;
   margin-left: 0%;
   width: 100%;
@@ -1465,7 +1465,7 @@ $start-button-size: 15vw;
 }
 
 .continue-modal {
-  background-color: $forty-percent-black;
+  background-color: colours.$forty-percent-black;
   bottom: 0;
   display: none;
   left: 0;
@@ -1474,7 +1474,7 @@ $start-button-size: 15vw;
   top: 0;
 
   .modal-inner-content {
-    border-bottom: 1px solid $white;
+    border-bottom: 1px solid colours.$white;
     margin-bottom: 1em;
     padding-bottom: 1em;
   }
@@ -1529,7 +1529,7 @@ $start-button-size: 15vw;
         .romper-restart-button {
           @include button;
           background-size: 80%;
-          border: 1px solid $white;
+          border: 1px solid colours.$white;
           border-radius: 50%;
           height: unset;
           margin: 0;
@@ -1538,12 +1538,12 @@ $start-button-size: 15vw;
 
           &:hover,
           &:focus {
-            background-color: $highlight-invert;
+            background-color: colours.$highlight-invert;
           }
         }
 
         .button-label {
-          color: $white;
+          color: colours.$white;
         }
       }
     }
@@ -1627,7 +1627,7 @@ $start-button-size: 15vw;
   }
 
   .ios-target-fullscreen {
-    background-color: $romper-background-color;
+    background-color: colours.$romper-background-color;
     right: 0;
     width: 100vw;
     z-index: 1;
@@ -1645,7 +1645,7 @@ $start-button-size: 15vw;
 // landscape fullscreen ios
 @media (min-width: 320px) and (orientation: landscape) {
   .ios-target-fullscreen {
-    background-color: $romper-background-color;
+    background-color: colours.$romper-background-color;
     bottom: 0;
     height: 100vh;
     left: 0;
@@ -1736,7 +1736,7 @@ $start-button-size: 15vw;
       }
 
       >.center {
-        border-top: 1px solid $white;
+        border-top: 1px solid colours.$white;
         bottom: $romper-button-height + 15px;
         height: $romper-button-height + 15px;
         padding: 10px 0 0;

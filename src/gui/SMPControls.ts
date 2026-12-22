@@ -61,7 +61,7 @@ class SMPControls extends BaseControls {
         this._setupAnalytics()
 
         // Controls enabled by default
-        this._controlsEnabled = true && !this._useExternalTransport()
+        this._controlsEnabled = !this._useExternalTransport()
         this._containerDiv = createElementWithClass(
             "div",
             "romper-smp-buttons",

@@ -1,4 +1,3 @@
-// @ts-expect-error - https://github.com/shaka-project/shaka-player/issues/3185
 import shaka from "shaka-player"
 import BasePlayoutEngine, {
     MEDIA_TYPES,
@@ -14,7 +13,6 @@ import {
 import {SHAKA_EVENTS} from "../Events"
 import {
     getSetting,
-    SHAKA_DEBUG_LEVEL,
     OVERRIDE_ACTIVE_BUFFERING,
     OVERRIDE_INACTIVE_BUFFERING,
 } from "../utils"
@@ -88,21 +86,6 @@ export default class DOMSwitchPlayoutEngine extends BasePlayoutEngine {
                 inactiveBufferingOverride,
                 10,
             )
-        }
-
-        // Shaka Logs only in shaka debug. Minified Shaka doesn't do logging
-        const shakaDebugLevel = getSetting(SHAKA_DEBUG_LEVEL)
-
-        if (shaka.log && isDebug() && shakaDebugLevel) {
-            if (shakaDebugLevel === "vv") {
-                shaka.log.setLevel(shaka.log.Level.V2)
-            } else if (shakaDebugLevel === "v") {
-                shaka.log.setLevel(shaka.log.Level.V1)
-            } else if (shakaDebugLevel === "debug") {
-                shaka.log.setLevel(shaka.log.Level.DEBUG)
-            } else if (shakaDebugLevel === "info") {
-                shaka.log.setLevel(shaka.log.Level.INFO)
-            }
         }
 
         shaka.polyfill.installAll()
